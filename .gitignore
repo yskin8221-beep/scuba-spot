@@ -1,0 +1,24 @@
+# Gradle / Build / NDK
+.gradle/
+.cxx/
+build/
+app/build/
+app/.cxx/
+captures/
+
+# Local / Secrets / Signing
+local.properties
+keystore/
+keystore.properties
+*.jks
+*.keystore
+
+# Binary distribution outputs
+*.apk
+*.aab
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
